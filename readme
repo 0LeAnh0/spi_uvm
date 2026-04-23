@@ -1,0 +1,17 @@
+List of files afffected.
+Outbound:
+  predictor.sv
+  spi_slave_monitor.sv
+  sb.sv
+  spi_slave_agent_pkg.svh
+
+Inbound:
+  predictor.sv
+  sb.sv
+  spi_driver.sv
+
+Requirements:
+  - Print messages in your transcript showing that the scoreboard is performing comparison on 32-bit data
+  - The current testbench prints out the randomized value of num_char. This should correlate with the number of comparisons in your simulation
+  - Email the transcript as proof of your completion. Be specific in the email subject whether you are working on Inbound or Outbound or both.
+

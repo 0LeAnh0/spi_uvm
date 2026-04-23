@@ -1,0 +1,24 @@
+# Questa / ModelSim generated artifacts
+sim/work/
+sim/coverage/
+sim/transcript
+sim/modelsim.ini
+sim/*.ucdb
+sim/*.wlf
+sim/*.log
+sim/vcover.log
+sim/design.*
+sim/top_ctrl_cov_report.txt
+
+# Coverage HTML export
+covhtmlreport/
+
+# Generated logs and reports
+tb/cov/transcript
+*.log
+*.ucdb
+transcript
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
